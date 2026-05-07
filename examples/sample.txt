@@ -1,0 +1,53 @@
+Artificial Intelligence and the Future of Work
+
+Artificial intelligence (AI) is rapidly reshaping the global workforce, presenting both significant 
+opportunities and profound challenges. As machine learning systems become increasingly capable of 
+performing tasks previously reserved for humans — from data analysis to creative writing — businesses, 
+governments, and workers must adapt to a new technological reality.
+
+The Economic Impact
+
+Studies from the World Economic Forum estimate that AI and automation will displace approximately 
+85 million jobs by 2025, while simultaneously creating 97 million new roles. This net positive 
+projection, however, masks significant disparities across industries, skill levels, and geographies. 
+Routine, repetitive tasks in manufacturing, logistics, and administrative work face the highest risk 
+of automation, while jobs requiring complex problem-solving, emotional intelligence, and creative 
+thinking are more resilient.
+
+The "skills gap" is emerging as one of the most pressing concerns. Workers whose roles are disrupted 
+by automation often lack the technical skills needed for the new positions AI creates. Bridging this 
+gap requires substantial investment in education and retraining programs — both from governments 
+and the private sector.
+
+Opportunities in the AI Era
+
+The flip side of displacement is creation. AI is spawning entirely new industries: AI safety research, 
+machine learning engineering, prompt engineering, AI ethics consulting, and human-AI collaboration 
+design are roles that barely existed a decade ago. Furthermore, AI acts as a powerful productivity 
+multiplier — enabling individual workers and small teams to accomplish what previously required 
+large departments.
+
+Healthcare is one sector seeing dramatic AI-driven transformation. Diagnostic AI systems now match 
+or exceed specialist-level accuracy in detecting certain cancers and retinal diseases from medical 
+imaging. Drug discovery timelines are compressing from decades to years. Remote patient monitoring 
+powered by AI is extending quality healthcare to underserved regions.
+
+Policy and Governance
+
+Governments worldwide are grappling with how to regulate AI while not stifling innovation. The 
+European Union's AI Act, the first comprehensive AI regulation globally, establishes a risk-based 
+framework categorizing AI applications by their potential harm. The United States has taken a 
+lighter-touch approach, relying on sector-specific guidance and voluntary commitments.
+
+Key policy debates include: who is liable when an AI system causes harm, how to prevent algorithmic 
+bias from perpetuating discrimination, and whether AI-generated content should be clearly labeled. 
+Universal basic income has been proposed as a safety net for workers displaced by automation, though 
+empirical evidence on its effectiveness remains mixed.
+
+Conclusion
+
+The trajectory of AI in the workplace will be shaped by the choices societies make today. Proactive 
+investment in education, thoughtful regulation, and inclusive economic policies can help ensure that 
+the gains from AI are broadly shared rather than concentrated among a small technological elite. 
+The technology itself is neither inherently beneficial nor harmful — it is a reflection of the values 
+and priorities of those who build and deploy it.
